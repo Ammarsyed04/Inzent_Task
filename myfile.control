@@ -1,6 +1,0 @@
-# myfile extension control file
-comment = 'Sample PostgreSQL extension with simple but unique PL/pgSQL utility functions'
-default_version = '1.0'
-module_pathname = '$libdir/myfile'
-relocatable = false
-schema = myfile
